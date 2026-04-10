@@ -1,0 +1,265 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  color: #333;
+}
+
+.wrap {
+  width: 1200px;
+  height: 700px;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+.popUp {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.popUpBox {
+  width: 400px;
+  height: 400px;
+  background-color: yellow;
+  text-align: center;
+}
+.close {
+  width: 50px;
+  padding: 10px;
+  background-color: gray;
+  margin: 0 auto;
+}
+header {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  margin: 0 auto;
+  justify-content: space-between;
+  position: relative;
+  z-index: 3;
+  border: 1px solid;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.slideBack {
+  position: absolute;
+  z-index: -1;
+  top: 99px;
+  width: 100%;
+  height: 200px;
+  background-color: rgb(118, 221, 255);
+  display: none;
+}
+.gnb {
+  display: flex;
+  text-align: center;
+  margin-top: 50px;
+  margin-right: 30px;
+}
+.gnb > li > a {
+  display: block;
+  width: 100px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+  background-color: rgb(0, 191, 255);
+}
+.gnb > li > a:hover {
+  background-color: #333;
+  color: white;
+}
+.sub {
+  display: none;
+}
+.sub > li > a {
+  display: block;
+  width: 100px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+  background-color: rgb(118, 221, 255);
+}
+.sub > li > a:hover {
+  background-color: #333;
+  color: white;
+}
+
+/* ========================================================================== */
+.slide {
+  position: relative;
+  z-index: 1;
+  width: 1200px;
+  height: 300px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+/* .slide > ul {
+  width: 100%;
+  height: 900px;
+  position: absolute;
+  animation: slide 10s linear infinite;
+} 
+위에서 아래, 아래에서 위  
+*/
+.slide > ul {
+  width: 300%;
+  height: 300px;
+  display: flex;
+  position: absolute;
+  animation: slide 10s linear infinite;
+}
+.slide img {
+  display: block;
+  width: 100%;
+  height: 300px;
+}
+
+@keyframes slide {
+  /* 0% {
+    top: 0;
+  }
+  30% {
+    top: 0;
+  }
+  35% {
+    top: -300px;
+  }
+  65% {
+    top: -300px;
+  }
+  70% {
+    top: -600px;
+  }
+  95% {
+    top: -600px;
+  }
+  100% {
+    top: 0;
+  } 
+  위에서 아래, 아래에서 위    
+  */
+  0% {
+    left: 0px;
+  }
+  30% {
+    left: 0px;
+  }
+  35% {
+    left: -1200px;
+  }
+  65% {
+    left: -1200px;
+  }
+  70% {
+    left: -2400px;
+  }
+  95% {
+    left: -2400px;
+  }
+  100% {
+    left: 0px;
+  }
+}
+
+/* ==================================================================================== */
+.contents {
+  display: flex;
+  width: 100%;
+  height: 200px;
+  margin: 0 auto;
+}
+.menu {
+  width: 100px;
+  height: 25px;
+  border: 1px solid;
+  border-bottom: none;
+  text-align: center;
+}
+.news {
+  width: 400px;
+  height: 100%;
+  border: 1px solid;
+  padding: 15px;
+}
+.news > ul {
+  border: 1px solid;
+}
+.news > ul > li {
+  padding: 2px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.gallery {
+  width: 400px;
+  height: 100%;
+  align-items: center;
+  border: 1px solid;
+  padding-top: 15px;
+}
+.gallery > ul {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid;
+  width: 400px;
+  height: 150px;
+  justify-content: center;
+  align-items: center;
+}
+.gallery img:hover {
+  display: block;
+  opacity: 0.8;
+}
+
+.baro {
+  width: 400px;
+  height: 100%;
+  border: 1px solid;
+  position: relative;
+}
+.baro h3 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 5px;
+  border-radius: 15px;
+}
+
+footer {
+  width: 100%;
+  height: 100px;
+  border: 1px solid;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top,
+.bottom {
+  width: 1000px;
+  height: 50px;
+  border: 1px solid;
+  line-height: 50px;
+}
+.bottom {
+  display: flex;
+  justify-content: center;
+}
+.familySite {
+  width: 200px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,211 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  color: #333;
+}
+
+.wrap {
+  display: flex;
+  width: 100%;
+  height: 650px;
+  position: relative;
+}
+.popBox {
+  position: absolute;
+  display: none;
+}
+
+.left {
+  width: 200px;
+  height: 100%;
+  text-align: center;
+  border: 1px solid;
+}
+.logo {
+  margin: 10px 5px;
+}
+
+.gnb {
+  margin: 5px;
+}
+.gnb > li > a {
+  display: block;
+  width: 100%;
+  height: 50px;
+  line-height: 50px;
+  background-color: rgb(160, 255, 255);
+}
+.gnb > li > a:hover {
+  color: white;
+  background-color: #333;
+}
+.sub > li {
+  display: none;
+}
+
+.sub > li > a {
+  display: block;
+  width: 100%;
+  height: 50px;
+  line-height: 50px;
+  background-color: rgb(201, 255, 255);
+}
+.sub > li > a:hover {
+  color: white;
+  background-color: #333;
+}
+
+/* ============================================================================== */
+.right {
+  width: calc(100% - 200px);
+  height: 650px;
+}
+.rTop {
+  width: 100%;
+  height: 400px;
+  display: flex;
+}
+.slide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.slide > ul {
+  position: absolute;
+  width: 300%;
+  height: 100%;
+  animation: slide 10s linear infinite;
+  display: flex;
+}
+
+@keyframes slide {
+  0% {
+    left: 0px;
+  }
+  30% {
+    left: 0px;
+  }
+  35% {
+    left: -100%;
+  }
+  65% {
+    left: -100%;
+  }
+  70% {
+    left: -200%;
+  }
+  95% {
+    left: -200%;
+  }
+  100% {
+    left: 0px;
+  }
+}
+.slide li {
+  width: calc(100% / 3);
+  height: 100%;
+}
+.slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.link {
+  width: 230px;
+  height: 100%;
+  text-align: center;
+  border: 1px solid;
+  padding-top: 10px;
+}
+.mText {
+  margin: 5px 10px;
+}
+/* ================================================================================== */
+.contents {
+  width: 100%;
+  height: 250px;
+  display: flex;
+}
+.menu {
+  width: 100px;
+  height: 50px;
+  border: 1px solid;
+  text-align: center;
+  line-height: 50px;
+  border-bottom: none;
+}
+.news {
+  width: 50%;
+  height: 100%;
+  border: 1px solid;
+}
+.news > ul {
+  width: 100%;
+  height: 100%;
+  border-top: 1px solid;
+  padding: 5px;
+}
+.news > ul > li {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+  border-bottom: 1px solid;
+}
+.news > ul > li > a {
+  display: block;
+  width: 500px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.gallery {
+  width: 50%;
+  height: 100%;
+  border: 1px solid;
+}
+
+.gallery > ul {
+  border-top: 1px solid;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  padding-top: 25px;
+}
+
+/* ============================================================== */
+
+footer {
+  width: 100%;
+  height: 100px;
+  display: flex;
+}
+
+.fLogo {
+  width: 200px;
+  height: 100px;
+  border: 1px solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.copyright {
+  width: calc(100% - 200px - 230px);
+  text-align: center;
+  line-height: 100px;
+  border: 1px solid;
+}
+.fBox {
+  width: 230px;
+  height: 100px;
+  border: 1px solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

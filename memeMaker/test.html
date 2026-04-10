@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Test Pencil Mode Button</title>
+  </head>
+  <body>
+    <button id="pencilMode">초기 텍스트</button>
+
+    <script>
+      const pencilModeBtn = document.getElementById("pencilMode");
+      let isPencliMode = false;
+
+      // 초기 텍스트 세팅
+      pencilModeBtn.innerText = isPencliMode ? "🌈 fill " : "✍️ stroke";
+
+      pencilModeBtn.addEventListener("click", () => {
+        isPencliMode = !isPencliMode;
+        pencilModeBtn.innerText = isPencliMode ? "🌈 fill " : "✍️ stroke";
+        console.log("버튼 클릭! isPencliMode:", isPencliMode);
+      });
+    </script>
+  </body>
+</html>

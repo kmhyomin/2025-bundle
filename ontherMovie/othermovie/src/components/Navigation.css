@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.Navigate {
+  width: 100%;
+  height: 100px;
+  background-color: white;
+  line-height: 100px;
+  text-align: center;
+}
+.home,
+.about {
+  text-decoration: none;
+  margin: 10px 20px;
+  color: black;
+  font-size: 30px;
+  padding: 10px;
+}
+.home:hover,
+.about:hover {
+  color: white;
+  background-color: #61dafb;
+  transition: 0.1s ease-in-out;
+  border-radius: 10%;
+}

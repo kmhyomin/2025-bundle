@@ -1,0 +1,120 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  color: #fff;
+}
+.notAbeltoCliclk{
+  pointer-events : none;
+  user-select: none; 
+}
+.hidden {
+  display: none !important;
+  /* 같은 요소에 id에 같은 속성을 넣을거면 이거 추천함. */
+}
+
+input {
+  all: unset;
+}
+button {
+  all: unset;
+  padding: 5px;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  text-align: center;
+  overflow: hidden;
+}
+#logInFrom {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 250px;
+}
+#logInFrom input:nth-child(1) {
+  display: block;
+  height: 50px;
+  line-height: 50px;
+  width: 300px;
+  border-bottom: 1px #fff solid;
+  font-size: 31px;
+}
+#logInFrom input:nth-child(2) {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  padding: 5px;
+  color: #333;
+  height: 25px;
+}
+#logInFrom input:nth-child(2):hover {
+  background-color: black;
+  opacity: 0.4;
+  border-radius: 10px;
+}
+input::placeholder {
+  color: aliceblue;
+  font-weight: 500;
+  font-size: 31px;
+}
+#todoForm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#todoForm input {
+  width: 600px;
+  height: 50px;
+  line-height: 50px;
+}
+#todoForm input:hover {
+  opacity: 0.8;
+  background-color: #333;
+  border-radius: 10px;
+}
+#clock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 90px;
+  margin-top: 10%;
+}
+#clock:hover {
+  background-color: #333 0.8;
+  cursor: default;
+}
+#quote {
+  position: absolute;
+  bottom: 0;
+  left: 45%;
+  right: 43%;
+  display: flex;
+  justify-content: center;
+}
+#quote span {
+  display: block;
+  padding: 5px;
+  white-space: nowrap;
+}
+.bgimg {
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  /*z-index: -1;
+  top: 0;
+  left: 0;를 쓰면  position:absolote를 쓰지 않아도 같은 효과를 낼 수 있다.*/
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
